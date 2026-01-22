@@ -1,0 +1,276 @@
+/* =========================
+   VARIABLES
+========================= */
+:root {
+  --bg-main: #ffffff;
+  --bg-soft: #f2f3f4;
+  --text-main: #111111;
+  --text-muted: #555555;
+  --border-light: #e5e5e5;
+  --black: #000000;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+.app {
+  overflow-x: hidden;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   NAV
+========================= */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 24px 80px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.nav-links a {
+  margin-left: 32px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  padding: 100px 80px;
+  align-items: center;
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero-text h1 {
+  font-size: 56px;
+  letter-spacing: -1.5px;
+}
+
+.hero-text p {
+  margin: 20px 0 32px;
+  max-width: 520px;
+  color: var(--text-muted);
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 24px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.primary {
+  background: var(--black);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  background: #222;
+}
+
+.full {
+  width: 100%;
+}
+
+/* =========================
+   INFO
+========================= */
+.info {
+  padding: 80px;
+  background: var(--bg-soft);
+}
+
+.tags span {
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 16px;
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* =========================
+   STEPS
+========================= */
+.steps {
+  padding: 80px;
+}
+
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.step {
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 32px;
+}
+
+/* =========================
+   ANALYSIS
+========================= */
+.analysis {
+  padding: 80px;
+  background: var(--bg-soft);
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 420px;
+  background: white;
+  padding: 36px;
+  border-radius: 20px;
+  border: 1px solid var(--border-light);
+}
+
+.upload {
+  height: 220px;
+  border: 2px dashed var(--border-light);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   FAQ
+========================= */
+.faq {
+  padding: 80px;
+}
+
+.faq-item {
+  padding: 20px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  padding: 40px;
+  background: #111;
+  color: #aaa;
+  text-align: center;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.9s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* =========================
+   SPLIT SECTIONS
+========================= */
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  padding: 100px 80px;
+  align-items: center;
+}
+
+.split.reverse {
+  direction: rtl;
+}
+
+.split.reverse > * {
+  direction: ltr;
+}
+
+.split-image img {
+  width: 100%;
+  border-radius: 24px;
+}
+
+.split-text h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.split-text p {
+  color: var(--text-muted);
+  max-width: 520px;
+}
+
+/* =========================
+   BEFORE / AFTER
+========================= */
+
+.compare {
+  padding: 100px 80px;
+  background: var(--bg-soft);
+  text-align: center;
+}
+
+.compare h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.compare-grid img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.compare-grid p {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
